@@ -1,0 +1,11 @@
+Videos professores/
+tests/
+*.csv
+*.md
+media/video-review.*
+.agents/
+.codex/
+.aws/
+.git/
+.env*
+node_modules/

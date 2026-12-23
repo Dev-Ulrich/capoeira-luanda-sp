@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR" data-state="SP">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10263e">
+<meta name="description" content="Encontre seu núcleo Capoeira Luanda em São Paulo e no Rio de Janeiro. Conheça os professores e agende uma aula experimental.">
+<title>Capoeira Luanda São Paulo — Encontre sua roda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script defer src="js/data.js"></script><script defer src="js/logic.js"></script><script defer src="js/config.js"></script><script defer src="js/videos.js"></script><script defer src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#nucleos">Ir para os núcleos</a>
+<header class="topbar">
+  <a class="wordmark" href="#inicio" aria-label="Capoeira Luanda São Paulo, início">
+    <img class="brand-logo" src="media/Logo.png" alt="Logo Capoeira Luanda" width="56" height="56" decoding="async">
+    <span>CAPOEIRA<br><strong>LUANDA</strong><small>SÃO PAULO</small></span>
+  </a>
+  <nav aria-label="Navegação principal"><a href="#nucleos">Núcleos</a><a href="#historia">Nossa história</a><a href="#graduacoes">Graduações</a></nav>
+  <button class="btn btn-light header-cta" data-lead>Agendar aula <span aria-hidden="true">↗</span></button>
+</header>
+<main id="inicio">
+<section class="hero">
+  <div class="hero-media">
+    <img id="hero-poster" alt="" fetchpriority="high" decoding="async">
+    <video id="hero-video" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="hero-shade"></div>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow"><span></span> Capoeira Regional Contemporânea</p>
+    <h1>O CORPO<br>APRENDE<br><em>A RODA</em><br><em>ENSINA</em></h1>
+    <p class="hero-copy">Movimento, música e tradição. Encontre um professor perto de você e dê o primeiro passo na capoeira.</p>
+    <div class="hero-actions"><button class="btn btn-primary" data-lead>Agendar aula experimental <span aria-hidden="true">↗</span></button><a href="#nucleos" class="btn btn-ghost">Encontrar núcleo <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <div class="hero-foot"><div><button id="motion-toggle" class="motion" aria-label="Reproduzir vídeo" title="Reproduzir vídeo">▶</button></div></div>
+</section>
+<section id="nucleos" class="section directory">
+  <div class="section-heading"><div><p class="eyebrow dark"><span></span> Onde treinar</p><h2>ENCONTRE<br>SUA RODA</h2></div><p>Escolha seu estado e filtre por cidade e bairro para consultar os locais de treino, horários e faixas etárias.</p></div>
+  <div class="locator">
+    <div class="map-pane">
+      <div class="map-top"><div><span>ENCONTRE SEU NÚCLEO</span><h3>Capoeira perto de você</h3></div><button type="button" id="map-reset" class="map-reset">Visão geral ↗</button></div>
+      <svg id="region-map" viewBox="0 0 760 450" role="group" aria-label="Mapa interativo dos núcleos em São Paulo e Rio de Janeiro">
+        <defs><pattern id="map-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c6d5d9" stroke-width=".5"/></pattern></defs>
+        <rect x="-500" y="-500" width="2000" height="1500" fill="url(#map-grid)"/>
+        <text class="ocean-label" x="570" y="365">OCEANO ATLÂNTICO</text>
+        <g id="states"><g class="state-shape active" data-map-state="SP" role="button" tabindex="0" aria-label="São Paulo, seis núcleos" aria-pressed="false"><path d="M398.0,176.3 L401.3,172.1 L402.2,166.6 L405.5,165.2 L407.9,159.9 L408.0,155.3 L402.1,151.8 L400.4,148.8 L393.9,147.6 L393.0,148.2 L387.3,150.4 L380.4,151.3 L381.2,147.4 L378.6,142.0 L374.5,137.2 L374.5,135.2 L372.9,128.1 L371.0,123.2 L368.5,117.4 L368.5,117.3 L370.8,109.9 L375.4,106.9 L373.1,99.9 L373.4,99.7 L373.1,98.4 L368.7,95.5 L364.9,91.1 L365.8,83.5 L368.2,79.6 L368.3,79.2 L362.9,72.9 L354.1,64.2 L350.8,65.6 L345.8,68.8 L339.1,65.2 L334.2,65.4 L333.2,70.6 L331.5,73.5 L327.0,68.2 L321.8,74.9 L314.8,68.7 L314.0,73.7 L301.2,73.6 L296.4,74.0 L290.4,76.0 L285.9,75.0 L280.8,75.7 L277.2,82.5 L278.3,89.9 L277.2,92.2 L273.0,90.2 L271.8,76.2 L267.4,75.2 L264.4,82.2 L260.9,84.9 L256.7,81.5 L256.4,79.8 L254.2,73.0 L257.2,64.2 L246.0,64.7 L237.3,61.2 L229.8,61.5 L221.2,62.2 L213.6,61.0 L210.2,58.5 L206.6,58.5 L197.4,58.2 L191.0,53.2 L185.1,54.8 L182.2,57.7 L178.2,61.0 L169.6,64.1 L167.3,65.4 L161.0,71.1 L160.9,71.8 L155.0,82.8 L142.1,87.3 L138.0,93.9 L129.8,103.1 L129.4,103.4 L126.1,111.3 L126.7,122.7 L118.5,129.1 L112.6,137.9 L113.6,146.2 L108.1,155.6 L100.4,160.2 L102.9,166.6 L97.1,172.2 L88.5,184.3 L84.4,192.9 L80.9,197.1 L70.0,204.2 L53.8,214.4 L46.9,218.9 L45.2,223.3 L48.9,223.1 L50.4,221.9 L55.1,219.9 L62.9,222.1 L64.0,222.5 L73.6,220.0 L76.4,223.0 L81.5,222.5 L82.8,222.6 L90.1,223.7 L95.9,225.3 L97.6,220.2 L98.5,217.6 L104.2,218.4 L104.4,218.4 L111.4,222.1 L112.0,222.8 L113.9,223.9 L121.5,226.1 L126.3,225.5 L126.5,225.5 L132.6,227.4 L136.4,225.2 L142.7,226.0 L144.6,226.4 L149.2,229.4 L151.3,230.3 L160.8,233.6 L162.2,233.0 L165.0,233.9 L170.7,238.0 L172.2,243.1 L180.9,240.4 L184.3,240.2 L187.0,242.1 L196.2,241.0 L197.3,242.9 L204.8,243.2 L208.7,242.4 L213.1,240.3 L217.4,243.3 L217.5,243.5 L225.1,250.0 L225.9,250.6 L226.5,251.4 L231.6,254.9 L236.5,262.9 L235.9,267.0 L238.1,273.5 L236.7,277.4 L237.9,285.1 L239.4,286.6 L240.2,293.6 L237.6,296.4 L241.5,301.7 L242.3,301.0 L244.2,307.5 L252.5,314.3 L251.7,319.2 L257.0,325.1 L257.1,330.3 L257.1,332.0 L257.2,332.7 L253.6,339.3 L253.8,345.8 L259.6,348.1 L262.3,346.3 L263.9,346.9 L275.8,346.4 L281.4,346.5 L292.9,346.1 L296.4,349.6 L294.8,361.0 L293.1,366.2 L295.4,371.1 L303.3,364.8 L308.2,368.2 L312.8,365.5 L320.7,384.5 L330.7,375.6 L331.0,369.2 L340.8,358.8 L358.2,346.5 L376.7,332.9 L386.6,321.2 L397.0,314.6 L402.8,311.4 L414.4,305.9 L416.5,304.3 L419.2,305.6 L425.8,305.5 L428.7,297.4 L444.7,291.5 L460.5,293.7 L462.7,296.5 L469.2,294.5 L467.5,288.5 L468.6,283.4 L475.8,280.7 L487.3,275.6 L496.0,266.1 L499.6,269.2 L506.2,268.1 L497.5,258.2 L500.7,255.8 L502.4,244.9 L510.9,240.9 L511.4,240.3 L518.8,236.8 L528.5,236.7 L536.9,226.4 L533.5,222.3 L527.2,221.4 L526.2,222.7 L520.4,222.9 L510.5,222.2 L508.1,217.3 L501.5,210.3 L499.6,211.7 L492.9,214.5 L485.3,215.4 L484.2,215.8 L481.8,217.8 L476.2,222.7 L469.0,225.2 L467.9,223.3 L464.6,221.4 L459.1,225.2 L459.3,222.1 L454.4,225.1 L453.7,220.4 L450.9,223.1 L452.8,225.1 L446.7,230.2 L451.8,232.2 L448.8,236.2 L443.1,238.3 L438.4,237.0 L433.2,239.8 L425.4,237.9 L417.0,240.3 L415.4,235.2 L417.7,232.0 L410.0,228.3 L414.4,225.8 L412.7,222.0 L410.9,217.3 L405.8,214.2 L402.1,212.3 L399.7,208.0 L396.2,204.4 L398.6,199.0 L399.1,196.7 L400.5,196.8 L403.1,194.2 L396.4,191.0 L400.3,186.6 L402.0,185.7 L398.0,176.3 Z M475.0,298.1 L478.3,292.7 L472.2,289.7 L466.6,302.0 L477.3,300.2 L475.0,298.1 Z"/><text x="220" y="202">SP</text></g><g class="state-shape active" data-map-state="RJ" role="button" tabindex="0" aria-label="Rio de Janeiro, um núcleo" aria-pressed="false"><path d="M510.9,240.9 L502.4,244.9 L500.7,255.8 L497.5,258.2 L506.2,268.1 L513.9,267.5 L516.5,263.5 L510.1,257.3 L506.3,258.1 L509.2,249.3 L517.3,247.6 L527.0,241.3 L526.9,247.8 L536.9,248.0 L545.7,242.5 L552.6,240.9 L557.2,241.0 L570.1,249.2 L585.3,246.9 L592.1,240.3 L586.0,234.6 L589.2,229.7 L598.9,227.6 L599.6,229.6 L599.5,230.6 L595.3,237.4 L594.9,243.2 L600.2,244.6 L620.7,242.3 L635.0,242.1 L640.5,242.4 L653.9,242.0 L657.7,235.4 L657.5,229.8 L656.5,221.9 L657.1,219.8 L666.0,211.0 L673.1,204.0 L681.2,200.1 L703.6,191.7 L710.8,187.3 L712.0,180.7 L708.4,163.1 L707.2,155.9 L713.1,144.1 L703.5,139.6 L695.8,140.4 L685.2,138.2 L680.3,136.4 L675.5,134.6 L671.6,132.3 L670.6,122.6 L670.2,118.4 L668.4,114.0 L664.5,112.6 L662.9,112.0 L659.9,113.6 L659.9,116.6 L657.3,122.1 L647.7,124.4 L651.3,127.4 L651.6,127.8 L649.5,130.5 L646.4,133.9 L645.3,135.6 L644.9,139.3 L643.7,146.3 L643.0,146.6 L640.9,151.6 L642.0,155.2 L637.0,161.0 L636.6,161.5 L641.3,168.9 L635.2,170.9 L630.7,173.1 L630.5,173.2 L622.7,176.8 L619.4,178.4 L606.0,185.4 L600.9,188.0 L593.2,192.3 L593.8,188.1 L593.8,187.8 L588.5,187.7 L583.0,186.5 L581.9,186.2 L577.0,189.6 L568.5,189.3 L564.2,191.2 L562.0,190.5 L559.0,189.8 L547.3,194.8 L536.1,199.7 L535.6,200.4 L531.7,202.1 L526.2,201.2 L520.9,201.5 L516.1,205.9 L509.6,208.8 L509.4,208.4 L501.8,209.6 L501.5,210.3 L501.5,210.3 L508.1,217.3 L510.5,222.2 L520.4,222.9 L526.2,222.7 L527.2,221.4 L533.5,222.3 L536.9,226.4 L528.5,236.7 L518.8,236.8 L511.4,240.3 L510.9,240.9 Z M526.8,258.9 L538.3,256.0 L533.2,251.4 L525.5,256.1 L526.8,258.9 Z M557.4,249.7 L547.5,248.7 L548.5,251.2 L557.4,249.8 L564.3,249.2 L564.3,248.6 L557.4,249.7 Z"/><text x="630" y="186">RJ</text></g></g>
+        <g id="map-pins"></g>
+      </svg>
+      <div class="map-bottom"><span><i></i> Selecione a foto de um professor</span></div>
+      
+    </div>
+    <div class="locator-side">
+      <h3>Qual é o seu estado?</h3>
+      <div class="state-options" id="state-filters" role="group" aria-label="Filtrar por estado"></div>
+      <div class="locator-field"><label for="city-filter">Cidade e bairro</label><select id="city-filter"><option value="">Todas as cidades e bairros</option></select></div>
+      <div class="map-status" id="map-status" aria-live="polite"></div>
+      <a href="#cards" class="text-link">Ver professores <span>↓</span></a>
+    </div>
+  </div>
+  <div class="results-header"><p id="result-count" aria-live="polite"></p><button class="subtle-btn" id="clear-filters">Limpar filtros</button></div>
+  <div class="teacher-grid" id="cards"></div>
+</section>
+<section id="historia" class="history section">
+  <div class="history-grid">
+    <figure class="history-image"><img id="story-photo" src="media/Mestres/mestre-jelon.jpg" alt="Mestre Jelon Vieira, fundador do Capoeira Luanda" width="960" height="958" loading="lazy" decoding="async"><figcaption><span>QUEM ABRIU O CAMINHO</span><strong>Mestre Jelon Vieira</strong><p>Uma vida dedicada à capoeira.</p></figcaption></figure>
+    <div class="history-body"><p class="eyebrow"><span></span> Nossa história</p><h2>RAÍZES FORTES<br>HISTÓRIA <em>VIVA</em>  </h2>
+      <p class="history-intro">A capoeira se aprende com o corpo, a escuta e a convivência. De mestre para aluno, cada roda mantém essa história em movimento.</p>
+      <p>O Capoeira Luanda nasceu em 6 de abril de 2007, sob a direção de Mestre Jelon Vieira e com a participação de Mestre Guerreiro em Goiânia. Um encontro de trajetórias que se transformou em comunidade.</p>
+      <p>Seguimos a Capoeira Regional Contemporânea, com raízes no método de Mestre Bimba. O nome Luanda homenageia o grupo de Mestre Eziquiel Martins, mestre de Jelon e parte fundamental dessa linhagem.</p>
+      <div class="history-milestone"><strong>2007</strong><div><span>O INÍCIO DE UMA NOVA RODA</span><p>Tradição, musicalidade e formação para novas gerações.</p></div></div>
+      <a class="text-link" href="https://www.capoeiraluanda.com.br/historia" target="_blank" rel="noopener noreferrer">Conheça a história oficial ↗</a>
+    </div>
+  </div>
+  <div class="masters-heading"><div><p class="eyebrow"><span></span> Respeito a quem veio antes</p><h3>OS MESTRES DA NOSSA HISTÓRIA</h3></div><p>Conhecimento que atravessa gerações.</p></div>
+  <div class="masters-grid">
+    <figure class="master-card"><img src="media/Mestres/mestre-bimba.jpg" width="250" height="314" alt="Mestre Bimba com um berimbau" loading="lazy" decoding="async"><figcaption><span>A BASE</span><h4>Mestre Bimba</h4><p>Referência da Capoeira Regional e dos fundamentos que orientam nossa prática.</p></figcaption></figure>
+    <figure class="master-card"><img src="media/Mestres/mestre-eziquiel.jpg" width="263" height="320" alt="Mestre Eziquiel Martins" loading="lazy" decoding="async"><figcaption><span>A LINHAGEM</span><h4>Mestre Eziquiel Martins</h4><p>Mestre de Jelon Vieira. Seu Grupo Luanda, em Salvador, inspira o nome do nosso grupo.</p></figcaption></figure>
+    <figure class="master-card"><img src="media/Mestres/mestre-jelon.jpg" width="960" height="958" alt="Mestre Jelon Vieira" loading="lazy" decoding="async"><figcaption><span>A FUNDAÇÃO</span><h4>Mestre Jelon Vieira</h4><p>Fundador do Capoeira Luanda e referência na difusão da capoeira pelo mundo.</p></figcaption></figure>
+    <figure class="master-card"><img src="media/Mestres/mestre-guerreiro.jpg" width="680" height="1127" alt="Mestre Guerreiro com um berimbau" loading="lazy" decoding="async"><figcaption><span>A CONTINUIDADE</span><h4>Mestre Guerreiro</h4><p>Cofundador do grupo em Goiânia, dedicado ao ensino e a projetos sociais.</p></figcaption></figure>
+  </div>
+  <p class="masters-source">Fotos e história: <a href="https://www.capoeiraluanda.com.br/pessoas" target="_blank" rel="noopener noreferrer">acervo do site oficial Capoeira Luanda ↗</a></p>
+</section>
+<section id="graduacoes" class="section grades">
+  <div class="section-heading"><div><p class="eyebrow dark"><span></span> Fundamentos</p><h2>O CAMINHO<br>DA CORDA</h2></div><p>A graduação reconhece a prática, a responsabilidade e o desenvolvimento de cada capoeirista. A troca de corda acontece no Batizado Anual.</p></div>
+  <div class="graduation-filters" role="group" aria-label="Filtrar cordas por faixa etária">
+    <button type="button" class="graduation-filter" data-graduation="completa" aria-pressed="true" aria-controls="cordas-completa">Completa</button>
+    <button type="button" class="graduation-filter" data-graduation="crianca" aria-pressed="false" aria-controls="cordas-crianca">Criança</button>
+    <button type="button" class="graduation-filter" data-graduation="adolescente" aria-pressed="false" aria-controls="cordas-adolescente">Adolescente</button>
+    <button type="button" class="graduation-filter" data-graduation="adulto" aria-pressed="false" aria-controls="cordas-adulto">Adulto</button>
+  </div>
+  <p id="graduation-status" class="graduation-status" aria-live="polite">Todas as faixas etárias</p>
+  <figure id="cordas-completa" class="graduation-chart" data-graduation-panel="completa">
+    <img src="media/caminho-das-cordas.png" width="1344" height="756" alt="Sistema completo de graduação Capoeira Luanda: infantil, adolescente e adulto." loading="lazy" decoding="async">
+  </figure>
+  <figure id="cordas-crianca" class="graduation-chart" data-graduation-panel="crianca" hidden>
+    <img src="media/caminho-das-cordas-infantil.png" width="1024" height="1024" alt="Graduação infantil, até 11 anos: crua e pontas amarela, laranja, azul, verde, roxa e marrom." loading="lazy" decoding="async">
+  </figure>
+  <figure id="cordas-adolescente" class="graduation-chart" data-graduation-panel="adolescente" hidden>
+    <img src="media/caminho-das-cordas-adolecente.png" width="1024" height="1024" alt="Graduação adolescente, de 12 a 17 anos: crua e crua com amarela, laranja, azul, verde, roxa e marrom." loading="lazy" decoding="async">
+  </figure>
+  <figure id="cordas-adulto" class="graduation-chart" data-graduation-panel="adulto" hidden>
+    <img src="media/caminho-das-cordas-adulto.png" width="1024" height="1024" alt="Graduação adulta, a partir de 18 anos: sequência de cordas da crua à preta." loading="lazy" decoding="async">
+  </figure>
+</section>
+
+</main>
+<footer class="site-footer" aria-label="Capoeira Luanda — informações e navegação">
+  <div class="footer-invitation">
+    <div><p class="eyebrow"><span></span> O encontro começa aqui</p><h2>A RODA<br><em>CONTINUA</em></h2></div><div class="footer-callout"><p>Encontre seu ritmo, conheça seu núcleo e venha fazer parte dessa história</p><button class="btn btn-primary" data-lead>Agendar minha primeira aula <span aria-hidden="true">↗</span></button></div>
+  </div>
+  <div class="footer-content">
+    <div class="footer-identity">
+      <a class="footer-brand" href="#inicio" aria-label="Capoeira Luanda — voltar ao início"><img class="brand-logo" src="media/Logo.png" alt="" width="100" height="100" loading="lazy" decoding="async"><span>CAPOEIRA<strong>LUANDA</strong><small>SÃO PAULO & RIO DE JANEIRO</small></span></a>
+      <p>Corpo, música e tradição em movimento<br>Capoeira Regional Contemporânea</p>
+      <a class="footer-official" href="https://www.capoeiraluanda.com.br/" target="_blank" rel="noopener noreferrer">Conheça o grupo no site oficial ↗</a>
+    </div>
+    <nav class="footer-links" aria-label="Explore a página"><h3>Explore</h3><a href="#inicio">Início</a><a href="#nucleos">Professores e núcleos</a><a href="#historia">Nossa história</a><a href="#graduacoes">Graduações</a></nav>
+    <div class="footer-locations"><h3>Encontre sua roda</h3><span class="footer-state">SÃO PAULO</span><p>São Paulo · Artur Nogueira · Mogi Mirim<br>Mogi Guaçu · Barueri</p><span class="footer-state">RIO DE JANEIRO</span><p>Rio de Janeiro · Centro</p><a href="#nucleos">Ver endereços e horários ↗</a></div>
+    <div class="footer-connect"><h3>Continue conectado</h3><a href="https://www.instagram.com/capoeiraluandaoficial/" target="_blank" rel="noopener noreferrer">Instagram do grupo ↗</a><a href="https://www.capoeiraluanda.com.br/pessoas" target="_blank" rel="noopener noreferrer">Mestres e trajetória ↗</a><p>Quer conversar com um professor?</p><a href="#nucleos">Escolha seu núcleo ↗</a></div>
+  </div>
+  <div class="footer-creator">
+    <span class="footer-copyright">© <span id="footer-year">2026</span> Capoeira Luanda</span>
+    <span>Criado por <strong>Victor Ulrich</strong></span>
+    <div class="footer-creator-links">
+      <a href="https://github.com/Dev-Ulrich" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Victor Ulrich (abre em nova aba)">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/victorulrichcosta/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Victor Ulrich (abre em nova aba)">LinkedIn ↗</a>
+    </div>
+  </div>
+</footer>
+<dialog id="lead-dialog" class="drawer" aria-labelledby="lead-title"><div class="dialog-top"><p class="eyebrow dark"><span></span> Aula experimental</p><button class="close" data-close aria-label="Fechar formulário">×</button></div>
+  <h2 id="lead-title">O PRIMEIRO<br>PASSO</h2><p>Informe seus dados para combinar a primeira aula com o núcleo escolhido.</p>
+  <form id="lead-form">
+    <label for="lead-teacher">Professor / núcleo</label><select id="lead-teacher" name="teacher" required></select>
+    <div class="selected-location" id="lead-location" aria-live="polite"></div><p id="lead-contact" class="lead-help"></p>
+    <label for="lead-name">Nome completo de quem fará o contato</label><input id="lead-name" name="name" required autocomplete="name" minlength="2" maxlength="100" placeholder="Seu nome completo">
+    <label for="lead-phone">WhatsApp</label><input id="lead-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(11) 99999-9999" maxlength="22">
+    <label for="lead-relation">Quem está solicitando?</label><select name="relation" id="lead-relation" required><option value="">Selecione</option><option>Eu mesmo(a)</option><option>Pai, mãe ou responsável legal</option></select>
+    <div id="lead-student-field" hidden><label for="lead-student-name">Nome completo do filho ou aluno</label><input id="lead-student-name" name="studentName" autocomplete="off" minlength="2" maxlength="100" placeholder="Nome do aluno pelo qual você é responsável" disabled></div>
+    <label for="lead-age">Faixa etária do aluno</label><select id="lead-age" name="age" required><option value="">Selecione</option><option>Bebê (até 2 anos)</option><option>3 a 5 anos</option><option>6 a 11 anos</option><option>12 a 17 anos</option><option>18 a 59 anos</option><option>60 anos ou mais</option></select>
+    <label for="lead-class">Turma de interesse</label><select id="lead-class" name="classId" required disabled><option value="">Selecione primeiro um núcleo</option></select>
+    <label for="lead-schedule">Dia e horário</label><select id="lead-schedule" name="schedule" required disabled><option value="">Selecione primeiro uma turma</option></select>
+    <label class="check"><input name="consent" type="checkbox" required><span>Concordo em compartilhar os dados informados com o professor escolhido, pelo WhatsApp, para conversar sobre a aula experimental.</span></label>
+    <p class="lead-help">Você poderá revisar a mensagem no WhatsApp antes de enviá-la</p><button type="submit" class="btn btn-primary submit">Continuar no WhatsApp ↗</button><div id="lead-result" role="status" aria-live="polite"></div>
+  </form>
+</dialog>
+<dialog id="profile-dialog" class="profile-dialog" aria-labelledby="profile-title">
+  <div class="dialog-top"><p class="eyebrow dark"><span></span> Conheça quem ensina</p><button class="close" data-close aria-label="Fechar perfil">×</button></div>
+  <div class="profile-layout"><div id="profile-portrait"></div><div class="profile-body">
+    <h2 id="profile-title"></h2><p id="profile-location" class="card-region"></p>
+    <h3>Trajetória</h3><div id="profile-bio" class="profile-bio"></div>
+    <h3>Redes sociais e contato</h3><div id="profile-socials" class="profile-socials"></div>
+  </div></div>
+</dialog>
+<!-- Player compacto compartilhado pelos cards; navegação aparece apenas com 2+ vídeos. -->
+<template id="lesson-carousel-template">
+  <section class="lesson-carousel">
+    <div class="lesson-heading"><span>Aula em movimento</span><strong class="lesson-title"></strong></div>
+    <div class="lesson-stage">
+      <div class="lesson-media"></div>
+      <button type="button" class="lesson-launch">
+        <img class="lesson-poster" alt="" loading="lazy" hidden>
+        <span class="lesson-play" aria-hidden="true">▶</span><span>Assistir à aula</span>
+      </button>
+    </div>
+    <div class="lesson-nav" role="group" aria-label="Escolher vídeo">
+      <button type="button" class="lesson-prev" aria-label="Vídeo anterior">←</button>
+      <span class="lesson-count" role="status" aria-live="polite" aria-atomic="true"></span>
+      <button type="button" class="lesson-next" aria-label="Próximo vídeo">→</button>
+    </div>
+    <div class="lesson-tools"><button type="button" class="lesson-fullscreen" disabled>Tela cheia ⛶</button><a class="lesson-external" target="_blank" rel="noopener noreferrer">Abrir vídeo ↗</a></div>
+    <p class="lesson-message" role="status"></p>
+  </section>
+</template>
+<noscript><p>Ative o JavaScript para usar os filtros e o formulário.</p></noscript>
+</body></html>
